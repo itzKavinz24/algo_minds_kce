@@ -1,0 +1,41 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Downloaded local speech model weights
+models/whisper-turbo/
+
+node_modules/
+tmp/
+output/
+report-generator/generated_reports/
+*.pre_*.py
+*.pre_*.js
+*.pre_*.jsx
+requirements.pre_*.txt
